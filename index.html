@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITORAL - Création de sites web professionnels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #7252C8, #8E4897, #5277E0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #7252C8, #8E4897, #5277E0);
+        }
+        .gradient-bg-reverse {
+            background: linear-gradient(135deg, #5277E0, #8E4897, #7252C8);
+        }
+        .gradient-button {
+            background: linear-gradient(90deg, #7252C8, #8E4897);
+            transition: all 0.3s ease;
+        }
+        .gradient-button:hover {
+            background: linear-gradient(90deg, #8E4897, #7252C8);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        .contact-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+        }
+        .social-link {
+            transition: all 0.3s ease;
+        }
+        .social-link:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <!-- Header -->
+    <header class="fixed w-full bg-black z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://i.postimg.cc/3N7T4BHW/Design-sans-titre-1.png" alt="SITORAL Logo" class="h-10 md:h-12">
+                <span class="ml-2 text-xl font-bold gradient-text">SITORAL</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#accueil" class="text-white hover:text-purple-300 transition">Accueil</a>
+                <a href="#services" class="text-white hover:text-purple-300 transition">Services</a>
+                <a href="#contact" class="text-white hover:text-purple-300 transition">Prendre contact</a>
+            </nav>
+            <button class="md:hidden text-white">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="md:hidden fixed top-0 left-0 w-full h-full bg-black z-40 flex flex-col items-center justify-center hidden" id="mobileMenu">
+        <button class="absolute top-6 right-6 text-white">
+            <i data-feather="x"></i>
+        </button>
+        <a href="#accueil" class="text-white text-2xl my-4 hover:text-purple-300 transition">Accueil</a>
+        <a href="#services" class="text-white text-2xl my-4 hover:text-purple-300 transition">Services</a>
+        <a href="#contact" class="text-white text-2xl my-4 hover:text-purple-300 transition">Prendre contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="min-h-screen flex items-center pt-24 pb-16 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-bold mb-8 gradient-text">
+                    Un site internet professionnel pour donner de la visibilité et de la crédibilité à votre entreprise.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-12">
+                    Aujourd'hui, un site internet est indispensable pour toute entreprise ou auto-entrepreneur.
+                    Il offre visibilité, crédibilité, permet de générer des contacts clients, d'intégrer vos réseaux sociaux, vos formulaires, vos paiements en ligne et même votre agenda.
+                </p>
+                <a href="#contact" class="inline-block px-8 py-4 rounded-full text-white font-bold gradient-button text-lg">
+                    Prendre contact
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 gradient-bg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Nos Offres</h2>
+            
+            <div class="flex flex-col md:flex-row gap-8 justify-center">
+                <!-- Offer 1 -->
+                <div class="bg-black bg-opacity-50 p-8 rounded-xl flex-1 max-w-md" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold gradient-text mb-4">Offre 1 – Site vitrine moderne</h3>
+                    <p class="text-xl font-semibold text-purple-200 mb-6">200 € – Paiement unique, sans abonnement</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Site vitrine moderne et personnalisable</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Intégration de formulaire de contact ou prise d'appel</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Liens vers réseaux sociaux</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Carte Google Map intégrée</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Livraison en 48h minimum</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full text-center px-6 py-3 rounded-full text-white font-bold gradient-button">
+                        Choisir cette offre
+                    </a>
+                </div>
+
+                <!-- Offer 2 -->
+                <div class="bg-black bg-opacity-50 p-8 rounded-xl flex-1 max-w-md" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold gradient-text mb-4">Offre 2 – Site personnalisable</h3>
+                    <p class="text-xl font-semibold text-purple-200 mb-6">?? € – Selon vos besoins</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Site multi-pages, nombre flexible</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Paiement Stripe possible</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Intégration d'agenda et réservation en ligne</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1"></i>
+                            <span>Options supplémentaires selon vos demandes</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full text-center px-6 py-3 rounded-full text-white font-bold gradient-button">
+                        Choisir cette offre
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 gradient-text">Prendre Contact</h2>
+            
+            <div class="max-w-2xl mx-auto">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nom" class="block text-gray-300 mb-2">Nom</label>
+                            <input type="text" id="nom" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+                        <div>
+                            <label for="prenom" class="block text-gray-300 mb-2">Prénom</label>
+                            <input type="text" id="prenom" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+                        <div>
+                            <label for="telephone" class="block text-gray-300 mb-2">Téléphone</label>
+                            <input type="tel" id="telephone" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-gray-300 mb-2">Message</label>
+                        <textarea id="message" rows="5" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-4 rounded-full text-white font-bold gradient-button text-lg">
+                        Envoyer le message
+                    </button>
+                </form>
+
+                <div class="mt-16">
+                    <h3 class="text-2xl font-bold gradient-text mb-8 text-center">Nous suivre</h3>
+                    <div class="flex flex-wrap justify-center gap-6">
+                        <a href="https://www.instagram.com/sitoralweb/" target="_blank" class="flex items-center social-link px-6 py-3 rounded-full bg-gray-800 hover:bg-gray-700">
+                            <i data-feather="instagram" class="text-pink-500 mr-3"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.facebook.com/SitoralWeb/" target="_blank" class="flex items-center social-link px-6 py-3 rounded-full bg-gray-800 hover:bg-gray-700">
+                            <i data-feather="facebook" class="text-blue-400 mr-3"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="mailto:sitoralweb@gmail.com" class="flex items-center social-link px-6 py-3 rounded-full bg-gray-800 hover:bg-gray-700">
+                            <i data-feather="mail" class="text-red-400 mr-3"></i>
+                            <span>Email: sitoralweb@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Contact Button -->
+    <a href="#contact" class="contact-button px-6 py-3 rounded-full text-white font-bold gradient-button shadow-lg hidden md:block">
+        Prendre contact
+    </a>
+
+    <!-- Footer -->
+    <footer class="gradient-bg-reverse py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <img src="https://i.postimg.cc/3N7T4BHW/Design-sans-titre-1.png" alt="SITORAL Logo" class="h-8 mr-2">
+                    <span class="text-lg font-bold gradient-text">SITORAL</span>
+                </div>
+                <div class="text-sm text-gray-300">
+                    &copy; 2023 SITORAL. Tous droits réservés.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Mobile menu toggle
+        const menuButton = document.querySelector('button[class*="md:hidden"]');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeButton = mobileMenu.querySelector('button');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+        });
+
+        closeButton.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+        });
+
+        // Show floating button when scrolling
+        window.addEventListener('scroll', () => {
+            const contactButton = document.querySelector('.contact-button');
+            if (window.scrollY > 300) {
+                contactButton.classList.remove('hidden');
+            } else {
+                contactButton.classList.add('hidden');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu if open
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                }
+            });
+        });
+
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
